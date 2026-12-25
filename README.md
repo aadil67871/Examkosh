@@ -55,7 +55,7 @@ ExamKosh/
 ### Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ExamKosh.git
+git clone https://github.com/aadil67871/ExamKosh.git
 ```
 
 ### Navigate to the project directory
