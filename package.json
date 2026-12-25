@@ -1,0 +1,36 @@
+{
+  "name": "examkosh",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test tests/core.mjs",
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start",
+    "check": "tsc --noEmit",
+    "lint": "prettier --check app lib tests",
+    "demo": "node demo.mjs",
+    "integration": "node tests/browser.cjs && node tests/mobile.cjs && node tests/api.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/katex": "^0.16.8",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "katex": "^0.19.1",
+    "lucide-react": "^1.96.0",
+    "next": "^16.5.3",
+    "postgres": "^4.3.0",
+    "prettier": "^3.10.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.1.2",
+    "zod": "^4.6.7"
+  }
+}
